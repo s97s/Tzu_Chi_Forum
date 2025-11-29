@@ -1,0 +1,167 @@
+{
+  "site": {
+    "page_title": { "en": "The 10th Tzu Chi Forum", "zh-TW": "第十屆慈濟論壇", "zh-HK": "第十屆慈濟論壇", "zh-CN": "第十届慈济论坛" },
+    "header_title": { "en": "The 10th Tzu Chi Forum", "zh-TW": "第十屆慈濟論壇", "zh-HK": "第十屆慈濟論壇", "zh-CN": "第十届慈济论坛" },
+    "nav_about": { "en": "About", "zh-TW": "關於論壇", "zh-HK": "關於論壇", "zh-CN": "关于论坛" },
+    "nav_organizer": { "en": "Organizer", "zh-TW": "主辦單位", "zh-HK": "主辦機構", "zh-CN": "主办单位" },
+    "nav_agenda": { "en": "Agenda", "zh-TW": "議程", "zh-HK": "議程", "zh-CN": "议程" },
+    "footer_copyright": { "en": "© 2025 Tzu Chi Forum. All rights reserved.", "zh-TW": "© 2025 慈濟論壇. 版權所有.", "zh-HK": "© 2025 慈濟論壇. 版權所有.", "zh-CN": "© 2025 慈济论坛. 版权所有." }
+  },
+  "hero": {
+    "title": { "en": "The 10th Tzu Chi Forum", "zh-TW": "第十屆慈濟論壇", "zh-HK": "第十屆慈濟論壇", "zh-CN": "第十届慈济论坛" },
+    "subtitle": { "en": "Technology for Goodness", "zh-TW": "科技向善", "zh-HK": "科技向善", "zh-CN": "科技向善" },
+    "event_time": {
+        "en": "December 4, 2025<br>December 5, 2025",
+        "zh-TW": "2025年12月4日<br>2025年12月5日",
+        "zh-HK": "2025年12月4日<br>2025年12月5日",
+        "zh-CN": "2025年12月4日<br>2025年12月5日"
+    },
+    "location": {
+        "en": "Hang Seng University, Hong Kong<br>Tzu Chi Charity Foundation, Kowloon Tong",
+        "zh-TW": "香港恒生大學<br>慈濟基金會，九龍塘",
+        "zh-HK": "香港恒生大學<br>慈濟基金會，九龍塘",
+        "zh-CN": "香港恒生大学<br>慈济基金会，九龙塘"
+    }
+  },
+  "about": {
+    "heading": { "en": "About the Forum", "zh-TW": "關於論壇", "zh-HK": "關於論壇", "zh-CN": "关于论坛" },
+    "text": {
+      "en": "<p>In today’s world, we are faced with a host of interconnected and complex challenges: extreme disasters driven by climate change, persistent inequality in the distribution of resources, worsening humanitarian crises, and ethical dilemmas arising from the rapid advancement of artificial intelligence and digital technologies. These \"wicked problems\" can no longer be addressed effectively by any single sector or organization alone. Instead, they demand integrated, cross-disciplinary thinking and collaborative solutions.</p><p>As an international humanitarian organization grounded in the core value of altruism, the Tzu Chi Foundation draws its founding principles from the compassion of Buddhist teachings and puts altruism into practice throughout society. Master Cheng Yen, the founder, has called on professionals from all walks of life to join in advancing humanitarian care and social ethics.</p><p>\"Technology for Goodness\" emphasizes the integration of care, empathy, and ethical considerations into the application of technology. Whether in disaster response, healthcare, equitable education, or environmental sustainability, using technology ethically and for goodness of society is a vital pathway for fostering cross-sector collaboration and addressing the pressing challenges facing humanity.</p><p>The 10th Tzu Chi Forum, themed \"Technology for Goodness,\" explores how we can harmonize humanistic values with modern technology and promote interdisciplinary collaboration. The forum seeks pathways to balance technological advancement with human-centered care, and to develop innovative solutions rooted in altruism and common goodness. By advancing ethical technology, social welfare, and sustainable development, the forum aims to address the world’s most complex challenges.</p>",
+      "zh-TW": "<p>當前世界面臨氣候變遷引發的極端災難、資源分配不均的持續性不平等、人道危機的惡化、以及人工智慧和數位科技快速發展帶來的倫理困境。這些「錯綜複雜的難題」已無法再單靠任何一個部門或組織來有效應對，而需要整合性的跨學科思維與協作解決方案。</p><p>慈濟基金會是一個以利他為核心價值、深植佛陀慈悲教義的國際人道組織，並將利他精神落實於社會的各個層面。創辦人證嚴法師呼籲各行各業的專業人士共同投入，推動人道關懷與社會倫理的進展。</p><p>「科技向善」強調將關懷、同理心與倫理考量融入科技應用之中。無論是在災難應變、醫療衛生、公平教育或環境永續等領域，以倫理道德和良善為出發點來運用科技，是促進跨部門協作、應對人類社會緊迫挑戰的關鍵途徑。</p><p>第十屆慈濟論壇以「科技向善」為主題，探討如何將人文價值與現代科技和諧共融，並促進跨領域合作。本論壇旨在尋求平衡科技進步與人文關懷的途徑，開發植根於利他與共同利益的創新解決方案。藉由推動倫理科技、社會福祉與永續發展，論壇旨在應對全球最複雜的挑戰。</p>",
+      "zh-HK": "<p>當今世界面臨氣候變化引發的極端災難、資源分配不均的持續性不平等、人道危機的惡化、以及人工智能和數碼科技迅速發展帶來的倫理困境。這些「錯綜複雜的難題」已無法再單靠任何一個部門或機構來有效應對，而需要整合性的跨學科思維與協作解決方案。</p><p>慈濟基金會是一個以利他為核心價值、深植佛陀慈悲教義的國際人道組織，並將利他精神落實於社會的各個層面。創辦人證嚴法師呼籲各行各業的專業人士共同投入，推動人道關懷與社會倫理的進展。</p><p>「科技向善」強調將關懷、同理心與倫理考量融入科技應用之中。無論是在災難應變、醫療衛生、公平教育或環境可持續發展等領域，以倫理道德和良善為出發點來運用科技，是促進跨部門協作、應對人類社會緊迫挑戰的關鍵途徑。</p><p>第十屆慈濟論壇以「科技向善」為主題，探討如何將人文價值與現代科技和諧共融，並促進跨領域合作。本論壇旨在尋求平衡科技進步與人文關懷的途徑，開發植根於利他與共同利益的創新解決方案。藉由推動倫理科技、社會福祉與可持續發展，論壇旨在應對全球最複雜的挑戰。</p>",
+      "zh-CN": "<p>当前世界面临气候变化引发的极端灾难、资源分配不均的持续性不平等、人道危机的恶化、以及人工智能和数字科技快速发展带来的伦理困境。这些“错综复杂的难题”已无法再单靠任何一个部门或组织来有效应对，而需要整合性的跨学科思维与协作解决方案。</p><p>慈济基金会是一个以利他为核心价值、深植佛陀慈悲教义的国际人道组织，并将利他精神落实于社会的各个层面。创办人证严法师呼吁各行各业的专业人士共同投入，推动人道关怀与社会伦理的进展。</p><p>“科技向善”强调将关怀、同理心与伦理考量融入科技应用之中。无论是在灾难应变、医疗卫生、公平教育或环境可持续发展等领域，以伦理道德和良善为出发点来运用科技，是促进跨部门协作、应对人类社会紧迫挑战的关键途径。</p><p>第十届慈济论坛以“科技向善”为主题，探讨如何将人文价值与现代科技和谐共融，并促进跨领域合作。本论坛旨在寻求平衡科技进步与人文关怀的途径，开发植根于利他与共同利益的创新解决方案。通过推动伦理科技、社会福祉与可持续发展，论坛旨在应对全球最复杂的挑战。</p>"
+    }
+  },
+  "organizers": {
+    "heading": { "en": "Organizer", "zh-TW": "主辦單位", "zh-HK": "主辦機構", "zh-CN": "主办单位" },
+    "list": [
+      { "logo": "Tzu Chi Charity Foundation.png", "name": { "en": "Tzu Chi Charity Foundation", "zh-TW": "慈濟基金會", "zh-HK": "慈濟基金會", "zh-CN": "慈济基金会" }, "type": { "en": "Organizer", "zh-TW": "主辦單位", "zh-HK": "主辦機構", "zh-CN": "主办单位" } },
+      { "logo": "hsu.webp", "name": { "en": "Hang Seng University of Hong Kong", "zh-TW": "香港恒生大學", "zh-HK": "香港恒生大學", "zh-CN": "香港恒生大学" }, "type": { "en": "Co-Organizer", "zh-TW": "協辦單位", "zh-HK": "協辦機構", "zh-CN": "协办单位" } },
+      { "logo": "awe.jpeg", "name": { "en": "Association for Well-being Economy", "zh-TW": "福祉經濟聯盟", "zh-HK": "福祉經濟聯盟", "zh-CN": "福祉经济联盟" }, "type": { "en": "Supporting Organizer", "zh-TW": "支持單位", "zh-HK": "支持機構", "zh-CN": "支持单位" } },
+      { "logo": "master-insight.jpg", "name": { "en": "Master Insight Media", "zh-TW": "灼見名家", "zh-HK": "灼見名家", "zh-CN": "灼见名家" }, "type": { "en": "Supporting Organizer", "zh-TW": "支持單位", "zh-HK": "支持機構", "zh-CN": "支持单位" } },
+      { "logo": "Center for the Study of Civilization of Goodness at Zhejiang University.png", "name": { "en": "Center for the Study of Civilization of Goodness at Zhejiang University", "zh-TW": "浙江大學向善文明研究中心", "zh-HK": "浙江大學向善文明研究中心", "zh-CN": "浙江大学向善文明研究中心" }, "type": { "en": "Supporting Organizer", "zh-TW": "支持單位", "zh-HK": "支持機構", "zh-CN": "支持单位" } },
+      { "logo": "egs.jpeg", "name": { "en": "Economy of Goodness Society", "zh-TW": "善經濟協會", "zh-HK": "善經濟協會", "zh-CN": "善经济协会" }, "type": { "en": "Supporting Organizer", "zh-TW": "支持單位", "zh-HK": "支持機構", "zh-CN": "支持单位" } }
+    ]
+  },
+  "agenda": {
+    "heading": { "en": "Forum Agenda", "zh-TW": "論壇議程", "zh-HK": "論壇議程", "zh-CN": "论坛议程" },
+    "items": [
+      { "event_date": "2025-12-04", "start_time": "08:30", "end_time": "09:00", "session_title": { "en": "Reception Opens", "zh-TW": "來賓報到", "zh-HK": "來賓報到", "zh-CN": "来宾报到" }, "session_type": { "en": "Opening", "zh-TW": "開幕", "zh-HK": "開幕", "zh-CN": "开幕" }, "speakers": { "en": "", "zh-TW": "", "zh-HK": "", "zh-CN": "" } },
+      { "event_date": "2025-12-04", "start_time": "09:00", "end_time": "09:20", "session_title": { "en": "Opening Ceremony", "zh-TW": "開幕典禮", "zh-HK": "開幕典禮", "zh-CN": "开幕典礼" }, "session_type": { "en": "Opening", "zh-TW": "開幕", "zh-HK": "開幕", "zh-CN": "开幕" }, "speakers": {
+          "en": "<b>Panelists:</b><ul class=\"list-disc list-inside\"><li>Simon Ho Shun-man (何順文), President, The Hang Seng University of Hong Kong</li><li>Po-Wen Yen (顏博文), CEO, Tzu Chi Charity Foundation</li></ul>",
+          "zh-TW": "<b>與談人:</b><ul class=\"list-disc list-inside\"><li>Simon Ho Shun-man (何順文), 香港恒生大學校長</li><li>顏博文, 慈濟基金會執行長</li></ul>",
+          "zh-HK": "<b>講者:</b><ul class=\"list-disc list-inside\"><li>Simon Ho Shun-man (何順文), 香港恒生大學校長</li><li>顏博文, 慈濟基金會行政總裁</li></ul>",
+          "zh-CN": "<b>与谈人:</b><ul class=\"list-disc list-inside\"><li>Simon Ho Shun-man (何顺文), 香港恒生大学校长</li><li>颜博文, 慈济基金会首席执行官</li></ul>"
+      }},
+      { "event_date": "2025-12-04", "start_time": "09:20", "end_time": "09:50", "session_title": { "en": "Keynote Speech 1", "zh-TW": "專題演講一", "zh-HK": "專題演講一", "zh-CN": "专题演讲一" }, "session_type": { "en": "Keynote", "zh-TW": "專題演講", "zh-HK": "專題演講", "zh-CN": "专题演讲" }, "speakers": {
+          "en": "Peter Lee Ka-kit (李家傑), Chairman, Henderson Land Development Group",
+          "zh-TW": "李家傑, 恒基兆業發展有限公司主席",
+          "zh-HK": "李家傑, 恒基兆業發展有限公司主席",
+          "zh-CN": "李家杰, 恒基兆业发展有限公司主席"
+      }},
+      { "event_date": "2025-12-04", "start_time": "09:50", "end_time": "10:20", "session_title": { "en": "Keynote Speech 2", "zh-TW": "專題演講二", "zh-HK": "專題演講二", "zh-CN": "专题演讲二" }, "session_type": { "en": "Keynote", "zh-TW": "專題演講", "zh-HK": "專題演講", "zh-CN": "专题演讲" }, "speakers": {
+          "en": "Bernard Charnwut Chan (陳智思), President, Asia Financial Group",
+          "zh-TW": "陳智思, 亞洲金融集團總裁",
+          "zh-HK": "陳智思, 亞洲金融集團總裁",
+          "zh-CN": "陈智思, 亚洲金融集团总裁"
+      }},
+      { "event_date": "2025-12-04", "start_time": "10:20", "end_time": "10:50", "session_title": { "en": "Keynote Speech 3", "zh-TW": "專題演講三", "zh-HK": "專題演講三", "zh-CN": "专题演讲三" }, "session_type": { "en": "Keynote", "zh-TW": "專題演講", "zh-HK": "專題演講", "zh-CN": "专题演讲" }, "speakers": {
+          "en": "Frederick Chavalit Tsao (曹慰德), Chairman, IMC Group",
+          "zh-TW": "曹慰德, 萬邦集團主席",
+          "zh-HK": "曹慰德, 萬邦集團主席",
+          "zh-CN": "曹慰德, 万邦集团主席"
+      }},
+      { "event_date": "2025-12-04", "start_time": "10:50", "end_time": "11:20", "session_title": { "en": "Break", "zh-TW": "休息", "zh-HK": "休息", "zh-CN": "休息" }, "session_type": { "en": "Break", "zh-TW": "休息", "zh-HK": "休息", "zh-CN": "休息" }, "speakers": { "en": "", "zh-TW": "", "zh-HK": "", "zh-CN": "" } },
+      { "event_date": "2025-12-04", "start_time": "11:20", "end_time": "12:00", "session_title": { "en": "Special Colloquium", "zh-TW": "特別論壇", "zh-HK": "特別論壇", "zh-CN": "特别论坛" }, "session_type": { "en": "Special Colloquium", "zh-TW": "特別論壇", "zh-HK": "特別論壇", "zh-CN": "特别论坛" }, "speakers": {
+          "en": "<b>Host:</b><ul class=\"list-disc list-inside\"><li>Rey-Sheng Her (何日生), Deputy CEO, Tzu Chi Charity Foundation</li></ul><b>Panelists:</b><ul class=\"list-disc list-inside\"><li>Peter Lee Ka-kit (李家傑), Chairman, Henderson Land Development Group</li><li>Bernard Charnwut Chan (陳智思), President, Asia Financial Group</li><li>Chavalit Frederick Tsao (曹慰德), Chairman, Tsao Pao Chee Group</li><li>Po-Wen Yen (顏博文), CEO, Tzu Chi Charity Foundation</li><li>Chris Bush, Executive Director, Institute for Business Innovation, UC Berkeley</li></ul>",
+          "zh-TW": "<b>主持人:</b><ul class=\"list-disc list-inside\"><li>何日生, 慈濟基金會副執行長</li></ul><b>與談人:</b><ul class=\"list-disc list-inside\"><li>李家傑, 恒基兆業發展有限公司主席</li><li>陳智思, 亞洲金融集團總裁</li><li>曹慰德, 萬邦集團主席</li><li>顏博文, 慈濟基金會執行長</li><li>Chris Bush, 加州大學柏克萊分校創新商業研究所執行長</li></ul>",
+          "zh-HK": "<b>主持:</b><ul class=\"list-disc list-inside\"><li>何日生, 慈濟基金會副行政總裁</li></ul><b>講者:</b><ul class=\"list-disc list-inside\"><li>李家傑, 恒基兆業發展有限公司主席</li><li>陳智思, 亞洲金融集團總裁</li><li>曹慰德, 萬邦集團主席</li><li>顏博文, 慈濟基金會行政總裁</li><li>Chris Bush, 加州大學柏克萊分校創新商業研究所執行長</li></ul>",
+          "zh-CN": "<b>主持人:</b><ul class=\"list-disc list-inside\"><li>何日生, 慈济基金会副执行长</li></ul><b>与谈人:</b><ul class=\"list-disc list-inside\"><li>李家杰, 恒基兆业发展有限公司主席</li><li>陈智思, 亚洲金融集团总裁</li><li>曹慰德, 万邦集团主席</li><li>颜博文, 慈济基金会首席执行官</li><li>Chris Bush, 加州大学伯克利分校创新商业研究所执行长</li></ul>"
+      }},
+      { "event_date": "2025-12-04", "start_time": "12:00", "end_time": "13:00", "session_title": { "en": "Panel Discussion 1: AI Technology and Ethical Thinking", "zh-TW": "專題討論一：人工智慧技術與倫理思維", "zh-HK": "專題討論一：人工智能技術與倫理思維", "zh-CN": "专题讨论一：人工智能技术与伦理思维" }, "session_type": { "en": "Panel Discussion", "zh-TW": "專題討論", "zh-HK": "專題討論", "zh-CN": "专题讨论" }, "speakers": {
+          "en": "<b>Host:</b><ul class=\"list-disc list-inside\"><li>Man Cheuk Fei (文灼非), CEO, Master Insight Media</li></ul><b>Panelists:</b><ul class=\"list-disc list-inside\"><li>Peter Hershock, Director of Asian Studies Development Program, East-West Center</li><li>Brian Grim (葛百彦), Founding President, Associate Scholar of Religious Freedom Project, Georgetown University</li><li>Ying Gang Sun (孫英剛), Professor of History, Zhejiang University</li></ul>",
+          "zh-TW": "<b>主持人:</b><ul class=\"list-disc list-inside\"><li>文灼非, 灼見名家傳媒行政總裁</li></ul><b>與談人:</b><ul class=\"list-disc list-inside\"><li>Peter Hershock, 東西方中心亞洲研究發展計畫主任</li><li>Brian Grim (葛百彦), 喬治城大學宗教自由項目創始主席及副學者</li><li>孫英剛, 浙江大學歷史系教授</li></ul>",
+          "zh-HK": "<b>主持:</b><ul class=\"list-disc list-inside\"><li>文灼非, 灼見名家傳媒行政總裁</li></ul><b>講者:</b><ul class=\"list-disc list-inside\"><li>Peter Hershock, 東西方中心亞洲研究發展計畫主任</li><li>Brian Grim (葛百彦), 喬治城大學宗教自由項目創始主席及副學者</li><li>孫英剛, 浙江大學歷史系教授</li></ul>",
+          "zh-CN": "<b>主持人:</b><ul class=\"list-disc list-inside\"><li>文灼非, 灼见名家传媒行政总裁</li></ul><b>与谈人:</b><ul class=\"list-disc list-inside\"><li>Peter Hershock, 东西方中心亚洲研究发展计划主任</li><li>Brian Grim (葛百彦), 乔治城大学宗教自由项目创始主席及副学者</li><li>孙英刚, 浙江大学历史系教授</li></ul>"
+      }},
+      { "event_date": "2025-12-04", "start_time": "13:00", "end_time": "14:00", "session_title": { "en": "Lunch", "zh-TW": "午餐", "zh-HK": "午餐", "zh-CN": "午餐" }, "session_type": { "en": "Break", "zh-TW": "休息", "zh-HK": "休息", "zh-CN": "休息" }, "speakers": { "en": "", "zh-TW": "", "zh-HK": "", "zh-CN": "" } },
+      { "event_date": "2025-12-04", "start_time": "14:00", "end_time": "14:30", "session_title": { "en": "Keynote Speech 4", "zh-TW": "專題演講四", "zh-HK": "專題演講四", "zh-CN": "专题演讲四" }, "session_type": { "en": "Keynote", "zh-TW": "專題演講", "zh-HK": "專題演講", "zh-CN": "专题演讲" }, "speakers": {
+          "en": "Chris Bush, Executive Director, Institute for Business Innovation, UC Berkeley",
+          "zh-TW": "Chris Bush, 加州大學柏克萊分校創新商業研究所執行長",
+          "zh-HK": "Chris Bush, 加州大學柏克萊分校創新商業研究所執行長",
+          "zh-CN": "Chris Bush, 加州大学伯克利分校创新商业研究所执行长"
+      }},
+      { "event_date": "2025-12-04", "start_time": "14:30", "end_time": "15:00", "session_title": { "en": "Keynote Speech 5", "zh-TW": "專題演講五", "zh-HK": "專題演講五", "zh-CN": "专题演讲五" }, "session_type": { "en": "Keynote", "zh-TW": "專題演講", "zh-HK": "專題演講", "zh-CN": "专题演讲" }, "speakers": {
+          "en": "Rey-Sheng Her (何日生), Deputy CEO, Tzu Chi Charity Foundation",
+          "zh-TW": "何日生, 慈濟基金會副執行長",
+          "zh-HK": "何日生, 慈濟基金會副行政總裁",
+          "zh-CN": "何日生, 慈济基金会副执行长"
+      }},
+      { "event_date": "2025-12-04", "start_time": "15:00", "end_time": "15:40", "session_title": { "en": "Special Colloquium", "zh-TW": "特別論壇", "zh-HK": "特別論壇", "zh-CN": "特别论坛" }, "session_type": { "en": "Special Colloquium", "zh-TW": "特別論壇", "zh-HK": "特別論壇", "zh-CN": "特别论坛" }, "speakers": {
+          "en": "<b>Host:</b><ul class=\"list-disc list-inside\"><li>John Wai-Keung Leung (梁偉強), Associate Vice President (Knowledge Exchange), The Hang Seng University of Hong Kong</li></ul><b>Panelists:</b><ul class=\"list-disc list-inside\"><li>Chris Bush, Executive Director, Institute for Business Innovation, UC Berkeley</li><li>Rey-Sheng Her (何日生), Deputy CEO, Tzu Chi Charity Foundation</li></ul>",
+          "zh-TW": "<b>主持人:</b><ul class=\"list-disc list-inside\"><li>梁偉強, 香港恒生大學協理副校長 (知識交流)</li></ul><b>與談人:</b><ul class=\"list-disc list-inside\"><li>Chris Bush, 加州大學柏克萊分校創新商業研究所執行長</li><li>何日生, 慈濟基金會副執行長</li></ul>",
+          "zh-HK": "<b>主持:</b><ul class=\"list-disc list-inside\"><li>梁偉強, 香港恒生大學協理副校長 (知識交流)</li></ul><b>講者:</b><ul class=\"list-disc list-inside\"><li>Chris Bush, 加州大學柏克萊分校創新商業研究所執行長</li><li>何日生, 慈濟基金會副行政總裁</li></ul>",
+          "zh-CN": "<b>主持人:</b><ul class=\"list-disc list-inside\"><li>梁伟强, 香港恒生大学协理副校长 (知识交流)</li></ul><b>与谈人:</b><ul class=\"list-disc list-inside\"><li>Chris Bush, 加州大学伯克利分校创新商业研究所执行长</li><li>何日生, 慈济基金会副执行长</li></ul>"
+      }},
+      { "event_date": "2025-12-04", "start_time": "15:40", "end_time": "16:00", "session_title": { "en": "Break", "zh-TW": "休息", "zh-HK": "休息", "zh-CN": "休息" }, "session_type": { "en": "Break", "zh-TW": "休息", "zh-HK": "休息", "zh-CN": "休息" }, "speakers": { "en": "", "zh-TW": "", "zh-HK": "", "zh-CN": "" } },
+      { "event_date": "2025-12-04", "start_time": "16:00", "end_time": "17:00", "session_title": { "en": "Panel Discussion 2: Compassionate Technology and Humanitarian Assistance", "zh-TW": "專題討論二：慈悲科技與人道援助", "zh-HK": "專題討論二：慈悲科技與人道援助", "zh-CN": "专题讨论二：慈悲科技与人道援助" }, "session_type": { "en": "Panel Discussion", "zh-TW": "專題討論", "zh-HK": "專題討論", "zh-CN": "专题讨论" }, "speakers": {
+          "en": "<b>Host:</b><ul class=\"list-disc list-inside\"><li>Po-Wen Yen (顏博文), CEO, Tzu Chi Charity Foundation</li></ul><b>Panelists:</b><ul class=\"list-disc list-inside\"><li>Jenn Chuan Chern (陳振川), Professor Emeritus of Civil Engineering at National Taiwan University, CEO at the Tang Prize Foundation</li><li>Yoshitsugu Hayashi, Distinguished Professor, Tokai-Gakuen University</li><li>Marshall Siao (蔡昇倫), Director, Jing Si Technology</li></ul>",
+          "zh-TW": "<b>主持人:</b><ul class=\"list-disc list-inside\"><li>顏博文, 慈濟基金會執行長</li></ul><b>與談人:</b><ul class=\"list-disc list-inside\"><li>陳振川, 國立台灣大學土木工程學系名譽教授，唐獎教育基金會執行長</li><li>Yoshitsugu Hayashi, 東海學園大學特聘教授</li><li>蔡昇倫, 靜思科技公司董事長</li></ul>",
+          "zh-HK": "<b>主持:</b><ul class=\"list-disc list-inside\"><li>顏博文, 慈濟基金會行政總裁</li></ul><b>講者:</b><ul class=\"list-disc list-inside\"><li>陳振川, 國立台灣大學土木工程學系名譽教授，唐獎教育基金會行政總裁</li><li>Yoshitsugu Hayashi, 東海學園大學特聘教授</li><li>蔡昇倫, 靜思科技公司董事長</li></ul>",
+          "zh-CN": "<b>主持人:</b><ul class=\"list-disc list-inside\"><li>颜博文, 慈济基金会首席执行官</li></ul><b>与谈人:</b><ul class=\"list-disc list-inside\"><li>陈振川, 国立台湾大学土木工程学系名誉教授，唐奖教育基金会首席执行官</li><li>Yoshitsugu Hayashi, 东海学园大学特聘教授</li><li>蔡昇伦, 静思科技公司董事长</li></ul>"
+      }},
+      { "event_date": "2025-12-05", "start_time": "08:30", "end_time": "09:00", "session_title": { "en": "Reception Opens", "zh-TW": "來賓報到", "zh-HK": "來賓報到", "zh-CN": "来宾报到" }, "session_type": { "en": "Opening", "zh-TW": "開幕", "zh-HK": "開幕", "zh-CN": "开幕" }, "speakers": { "en": "", "zh-TW": "", "zh-HK": "", "zh-CN": "" } },
+      { "event_date": "2025-12-05", "start_time": "09:00", "end_time": "09:10", "session_title": { "en": "Open Remarks", "zh-TW": "開幕致詞", "zh-HK": "開幕致詞", "zh-CN": "开幕致词" }, "session_type": { "en": "Opening", "zh-TW": "開幕", "zh-HK": "開幕", "zh-CN": "开幕" }, "speakers": {
+          "en": "Mr Brian SUN, our Assistant Commissioner (Data Applications), Digital Policy Office, The Government of the HKSAR of the People's Republic of China (to be confirmed)",
+          "zh-TW": "孫先生, 香港特別行政區政府數位政策辦公室助理專員（數據應用）(待確認)",
+          "zh-HK": "孫先生, 香港特別行政區政府數碼政策辦公室助理專員（數據應用）(待確認)",
+          "zh-CN": "孙先生, 香港特别行政区政府数字政策办公室助理专员（数据应用）(待确认)"
+      }},
+      { "event_date": "2025-12-05", "start_time": "09:10", "end_time": "09:40", "session_title": { "en": "Keynote Speech 6", "zh-TW": "專題演講六", "zh-HK": "專題演講六", "zh-CN": "专题演讲六" }, "session_type": { "en": "Keynote", "zh-TW": "專題演講", "zh-HK": "專題演講", "zh-CN": "专题演讲" }, "speakers": {
+          "en": "Yong Hua Lin(林詠華), Vice president and Chief engineer of Beijing Academy of Artificial Intelligence",
+          "zh-TW": "林詠華, 北京智源人工智能研究院副院長兼總工程師",
+          "zh-HK": "林詠華, 北京智源人工智能研究院副院長兼總工程師",
+          "zh-CN": "林咏华, 北京智源人工智能研究院副院长兼总工程师"
+      }},
+      { "event_date": "2025-12-05", "start_time": "09:40", "end_time": "10:30", "session_title": { "en": "Panel Discussion 3: Managing for Social Impact in the Era of Technological Change", "zh-TW": "專題討論三：科技變革時代的社會影響力管理", "zh-HK": "專題討論三：科技變革時代的社會影響力管理", "zh-CN": "专题讨论三：科技变革时代的社会影响力管理" }, "session_type": { "en": "Panel Discussion", "zh-TW": "專題討論", "zh-HK": "專題討論", "zh-CN": "专题讨论" }, "speakers": {
+          "en": "<b>Host:</b><ul class=\"list-disc list-inside\"><li>Kenneth Kwong(鄺家麒), Associate Director of the Institute of Knowledge Exchange at The Hang Seng University of Hong Kong</li></ul><b>Panelists:</b><ul class=\"list-disc list-inside\"><li>Dr. Ricky Szeto, Chairman of the Advisory Committee, Center for Management as a Liberal Art, Hang Seng University of Hong Kong</li></ul>",
+          "zh-TW": "<b>主持人:</b><ul class=\"list-disc list-inside\"><li>鄺家麒, 香港恒生大學知識交流處副處長</li></ul><b>與談人:</b><ul class=\"list-disc list-inside\"><li>司徒永富博士, 香港恒生大學文學院管理諮詢委員會主席</li></ul>",
+          "zh-HK": "<b>主持:</b><ul class=\"list-disc list-inside\"><li>鄺家麒, 香港恒生大學知識交流處副處長</li></ul><b>講者:</b><ul class=\"list-disc list-inside\"><li>司徒永富博士, 香港恒生大學文學院管理諮詢委員會主席</li></ul>",
+          "zh-CN": "<b>主持人:</b><ul class=\"list-disc list-inside\"><li>邝家麒, 香港恒生大学知识交流处副处长</li></ul><b>与谈人:</b><ul class=\"list-disc list-inside\"><li>司徒永富博士, 香港恒生大学文学院管理咨询委员会主席</li></ul>"
+      }},
+      { "event_date": "2025-12-05", "start_time": "10:30", "end_time": "11:00", "session_title": { "en": "Keynote Speech 7: Investing for Technology for Goodness", "zh-TW": "專題演講七：為善的科技投資", "zh-HK": "專題演講七：為善的科技投資", "zh-CN": "专题演讲七：为善的科技投资" }, "session_type": { "en": "Keynote", "zh-TW": "專題演講", "zh-HK": "專題演講", "zh-CN": "专题演讲" }, "speakers": {
+          "en": "Fred Li, Managing Director, Gobi Partners",
+          "zh-TW": "Fred Li, 戈壁創投董事總經理",
+          "zh-HK": "Fred Li, 戈壁創投董事總經理",
+          "zh-CN": "Fred Li, 戈壁创投董事总经理"
+      }},
+      { "event_date": "2025-12-05", "start_time": "11:00", "end_time": "11:15", "session_title": { "en": "Tea Break", "zh-TW": "茶歇", "zh-HK": "茶歇", "zh-CN": "茶歇" }, "session_type": { "en": "Break", "zh-TW": "休息", "zh-HK": "休息", "zh-CN": "休息" }, "speakers": { "en": "", "zh-TW": "", "zh-HK": "", "zh-CN": "" } },
+      { "event_date": "2025-12-05", "start_time": "11:15", "end_time": "12:00", "session_title": { "en": "Panel Discussion 4: Corporate Co-Goodness and Social Practice", "zh-TW": "專題討論四：企業共善與社會實踐", "zh-HK": "專題討論四：企業共善與社會實踐", "zh-CN": "专题讨论四：企业共善与社会实践" }, "session_type": { "en": "Panel Discussion", "zh-TW": "專題討論", "zh-HK": "專題討論", "zh-CN": "专题讨论" }, "speakers": {
+          "en": "<b>Host:</b><ul class=\"list-disc list-inside\"><li>Kenneth Kwong(鄺家麒), Associate Director of the Institute of Knowledge Exchange at The Hang Seng University of Hong Kong</li></ul><b>Panelists:</b><ul class=\"list-disc list-inside\"><li>Eric Yu, Head of Operations, Tencent Sustainable Social Value</li><li>Eric Chan, Chief Public Mission Officer, Cyberport (to be confirmed)</li></ul>",
+          "zh-TW": "<b>主持人:</b><ul class=\"list-disc list-inside\"><li>鄺家麒, 香港恒生大學知識交流處副處長</li></ul><b>與談人:</b><ul class=\"list-disc list-inside\"><li>Eric Yu, 騰訊可持續社會價值事業部營運總監</li><li>Eric Chan, 數碼港首席公眾使命總監 (待確認)</li></ul>",
+          "zh-HK": "<b>主持:</b><ul class=\"list-disc list-inside\"><li>鄺家麒, 香港恒生大學知識交流處副處長</li></ul><b>講者:</b><ul class=\"list-disc list-inside\"><li>Eric Yu, 騰訊可持續社會價值事業部營運總監</li><li>Eric Chan, 數碼港首席公眾使命總監 (待確認)</li></ul>",
+          "zh-CN": "<b>主持人:</b><ul class=\"list-disc list-inside\"><li>邝家麒, 香港恒生大学知识交流处副处长</li></ul><b>与谈人:</b><ul class=\"list-disc list-inside\"><li>Eric Yu, 腾讯可持续社会价值事业部运营总监</li><li>Eric Chan, 数码港首席公众使命总监 (待确认)</li></ul>"
+      }},
+      { "event_date": "2025-12-05", "start_time": "12:00", "end_time": "13:30", "session_title": { "en": "Lunch", "zh-TW": "午餐", "zh-HK": "午餐", "zh-CN": "午餐" }, "session_type": { "en": "Break", "zh-TW": "休息", "zh-HK": "休息", "zh-CN": "休息" }, "speakers": { "en": "", "zh-TW": "", "zh-HK": "", "zh-CN": "" } },
+      { "event_date": "2025-12-05", "start_time": "13:30", "end_time": "14:00", "session_title": { "en": "Keynote Speech 8: Innovation Technology for Sustainable Development (Climate Challenges, Energy Save, and Heritage Preservation)", "zh-TW": "專題演講八：永續發展的創新技術（氣候挑戰、節能與文化遺產保護）", "zh-HK": "專題演講八：可持續發展的創新技術（氣候挑戰、節能與文化遺產保護）", "zh-CN": "专题演讲八：可持续发展的创新技术（气候挑战、节能与文化遗产保護）" }, "session_type": { "en": "Keynote", "zh-TW": "專題演講", "zh-HK": "專題演講", "zh-CN": "专题演讲" }, "speakers": {
+          "en": "Shrisankaraan Sankar Villupuram, Director, ARUP",
+          "zh-TW": "Shrisankaraan Sankar Villupuram, ARUP董事",
+          "zh-HK": "Shrisankaraan Sankar Villupuram, ARUP董事",
+          "zh-CN": "Shrisankaraan Sankar Villupuram, ARUP董事"
+      }},
+      { "event_date": "2025-12-05", "start_time": "14:00", "end_time": "14:40", "session_title": { "en": "Panel Discussion 5: AI Innovation Technology for Building Trust, Consumer Journeys, and Massive Adoption", "zh-TW": "專題討論五：建立信任、消費者旅程與大規模採用的AI創新技術", "zh-HK": "專題討論五：建立信任、消費者旅程與大規模採用的AI創新技術", "zh-CN": "专题讨论五：建立信任、消费者旅程与大规模采用的AI创新技术" }, "session_type": { "en": "Panel Discussion", "zh-TW": "專題討論", "zh-HK": "專題討論", "zh-CN": "专题讨论" }, "speakers": {
+          "en": "<b>Host:</b><ul class=\"list-disc list-inside\"><li>Man Cheuk Fei (文灼非), CEO, Master Insight Media</li></ul><b>Panelists:</b><ul class=\"list-disc list-inside\"><li>Anthony Sar, Co-founder and CEO, Finoverse</li></ul>",
+          "zh-TW": "<b>主持人:</b><ul class=\"list-disc list-inside\"><li>文灼非, 灼見名家傳媒行政總裁</li></ul><b>與談人:</b><ul class=\"list-disc list-inside\"><li>Anthony Sar, Finoverse聯合創辦人兼行政總裁</li></ul>",
+          "zh-HK": "<b>主持:</b><ul class=\"list-disc list-inside\"><li>文灼非, 灼見名家傳媒行政總裁</li></ul><b>講者:</b><ul class=\"list-disc list-inside\"><li>Anthony Sar, Finoverse聯合創辦人兼行政總裁</li></ul>",
+          "zh-CN": "<b>主持人:</b><ul class=\"list-disc list-inside\"><li>文灼非, 灼见名家传媒行政总裁</li></ul><b>与谈人:</b><ul class=\"list-disc list-inside\"><li>Anthony Sar, Finoverse联合创始人兼首席执行官</li></ul>"
+      }},
+      { "event_date": "2025-12-05", "start_time": "14:40", "end_time": "15:20", "session_title": { "en": "Panel Discussion 6 | Cantonese/Mandarin: Agentic AI Innovation Empowers Creative Collaboration and Humanistic Storytelling", "zh-TW": "專題討論六 | 粵語/國語：生成式AI賦能創意協作與人文敘事", "zh-HK": "專題討論六 | 粵語/國語：生成式AI賦能創意協作與人文敘事", "zh-CN": "专题讨论六 | 粤语/普通话：生成式AI赋能创意协作与人文叙事" }, "session_type": { "en": "Panel Discussion", "zh-TW": "專題討論", "zh-HK": "專題討論", "zh-CN": "专题讨论" }, "speakers": {
+          "en": "<b>Host:</b><ul class=\"list-disc list-inside\"><li>Carrie Law, Board Advisor, Asian Artificial Intelligence Association; Founder, WOW IMPACT GROUP</li></ul><b>Panelists:</b><ul class=\"list-disc list-inside\"><li>Lily Yan, Chief Business Representative, Hong Kong & Macau Regions, iFlyTek</li><li>Man Cheuk Fei (文灼非), CEO, Master Insight Media</li><li>Representative, HK01</li></ul>",
+          "zh-TW": "<b>主持人:</b><ul class=\"list-disc list-inside\"><li>Carrie Law, 亞洲人工智能協會顧問; WOW IMPACT GROUP創辦人</li></ul><b>與談人:</b><ul class=\"list-disc list-inside\"><li>Lily Yan, iFlyTek港澳區首席業務代表</li><li>文灼非, 灼見名家傳媒行政總裁</li><li>HK01代表</li></ul>",
+          "zh-HK": "<b>主持:</b><ul class=\"list-disc list-inside\"><li>Carrie Law, 亞洲人工智能協會顧問; WOW IMPACT GROUP創辦人</li></ul><b>講者:</b><ul class=\"list-disc list-inside\"><li>Lily Yan, iFlyTek港澳區首席業務代表</li><li>文灼非, 灼見名家傳媒行政總裁</li><li>HK01代表</li></ul>",
+          "zh-CN": "<b>主持人:</b><ul class=\"list-disc list-inside\"><li>Carrie Law, 亚洲人工智能协会顾问; WOW IMPACT GROUP创始人</li></ul><b>与谈人:</b><ul class=\"list-disc list-inside\"><li>Lily Yan, iFlyTek港澳区首席业务代表</li><li>文灼非, 灼见名家传媒行政总裁</li><li>HK01代表</li></ul>"
+      }},
+      { "event_date": "2025-12-05", "start_time": "15:20", "end_time": "16:00", "session_title": { "en": "Closing Ceremony", "zh-TW": "閉幕典禮", "zh-HK": "閉幕典禮", "zh-CN": "闭幕典礼" }, "session_type": { "en": "Closing Ceremony", "zh-TW": "閉幕", "zh-HK": "閉幕", "zh-CN": "闭幕" }, "speakers": { "en": "", "zh-TW": "", "zh-HK": "", "zh-CN": "" } }
+    ]
+  }
+}
